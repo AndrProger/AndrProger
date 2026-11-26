@@ -1,0 +1,26 @@
+{
+  "login": "AndrProger",
+  "host": "astana",
+  "name": "Andrey Starinenko",
+  "headline": "Senior Backend Engineer · Java / Spring",
+  "facts": [
+    ["role", "Senior Backend Engineer"],
+    ["focus", "integrations · microservices · AI tooling"],
+    ["lang", "Java · Kotlin · Go"],
+    ["stack", "Spring Boot · WebFlux · Kafka"],
+    ["data", "PostgreSQL · Elasticsearch"],
+    ["infra", "Docker · GitLab CI · Linux"],
+    ["based", "Astana, Kazakhstan"]
+  ],
+  "about": [
+    "Backend engineer from Kazakhstan, building services in Java and Kotlin on Spring.",
+    "Day to day: system integrations, reactive microservices, Kafka pipelines and multithreaded load handling.",
+    "Lately: wiring LLM agents into real engineering work: MCP servers, Claude Code skills, automation."
+  ],
+  "links": [
+    ["LinkedIn", "https://www.linkedin.com/in/andrey-starinenko-5a8206264/", "0A66C2", "linkedin"],
+    ["Telegram", "https://t.me/Local_engineer", "26A5E4", "telegram"]
+  ],
+  "projects_limit": 4,
+  "skip_repos": ["AndrProger", "test1", "test_itp", "forking-lesson", "saveF"]
+}
